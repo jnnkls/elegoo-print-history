@@ -17,7 +17,7 @@ each return a list of `entry()` dicts, `main` writes them to one file. The file 
 ## Status (2027-01-01)
 
 - Works with a real Carbon 2. The Carbon is only tested against the stand-in.
-- Undecided: the license.
+- MIT license. Releases through release-please.
 
 ## Pitfalls
 - Never read or write `.env*`, keys or `~/.ssh`; use the Secret Provider's run command (`wizard doctor` shows it; default `op run --`).

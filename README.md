@@ -80,6 +80,6 @@ The protocols aren't officially documented for this use. The Carbon 2 part follo
 [protocol notes](https://github.com/danielcherubini/elegoo-homeassistant/blob/main/docs/CC2_PROTOCOL.md) of the
 elegoo-homeassistant project.
 
-This is an independent project, not affiliated with Elegoo.
+This is an independent project, not affiliated with Elegoo. [MIT license](LICENSE).
 
 Made with 💚 by [Jani](https://jnnkls.dev) & Claude 🤖
